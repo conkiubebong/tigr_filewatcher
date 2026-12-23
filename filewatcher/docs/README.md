@@ -15,4 +15,4 @@
 
 ## Origin
 
-The design follows the [`notify`](https://github.com/notify-rs/notify) crate (MIT / Apache-2.0). Its source code was not copied; this is an independent implementation in Tigr. The attribution notice is in [LICENSE-UPSTREAM](../LICENSE-UPSTREAM). Keep it and its copyright notice in every release.
+The design follows the [`notify`](https://github.com/notify-rs/notify) crate (CC0-1.0). Its source code was not copied; this is an independent implementation in Tigr. The attribution is in [LICENSE-UPSTREAM](../LICENSE-UPSTREAM).
